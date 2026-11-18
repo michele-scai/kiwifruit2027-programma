@@ -3,7 +3,7 @@
  "giorni": [
   {
    "id": "d0",
-   "etichetta": "2-4 Sept",
+   "etichetta": "2-5 Sept",
    "sotto": "Pre-congress"
   },
   {
@@ -94,10 +94,10 @@
    "tipo": "escursione",
    "titolo": "Pre-congress Tour",
    "presiede": "",
-   "dettagli": "Lazio region, Italy.",
-   "interventi": "",
+   "dettagli": "Latina, Hotel Europa 4*. Visits to kiwifruit orchards and/or packing facilities organised by Zespri Innovation.",
+   "interventi": "2 Sept | Arrival in Latina: individual arrival, dinner at leisure | |\n3 Sept | Technical visits, Ninfa & Sermoneta: Garden of Ninfa, Sermoneta historic centre, Valvisciolo Abbey | |\n4 Sept | Technical visits, Fossanova & San Felice Circeo: Fossanova Abbey and village, San Felice Circeo | |\n5 Sept | Departure for Matera by reserved bus | |",
    "indicativo": true,
-   "orarioTesto": "2-4 Sept"
+   "orarioTesto": "2-5 Sept"
   },
   {
    "giorno": "d1",
